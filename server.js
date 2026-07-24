@@ -17,7 +17,6 @@ const app = express();
 // Import Routes
 const studentRoutes = require("./routes/studentRoutes");
 const authRoutes = require("./routes/authRoutes");
-
 // Built-in Middleware
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
